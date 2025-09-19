@@ -1,0 +1,8 @@
+DOMANDA 1:
+
+In Java, una classe definisce sia i suoi dati che il suo comportamento e può essere istanziata. Un interfaccia invece è formata solo da metodi astratti che non hanno un implementazione diretta. Essa non può essere istanziata e può essere implementata da più classi. Un esempio di utilizzo è l'interfaccia "Animale" con il metodo astratto "EmettiVerso()", e una classe cane che, oltre a definire il nome, il sesso, la razza, il tipo di verso  e implementa il metodo astratto EmettiVerso() 
+
+
+DOMANDA 2:
+
+In Java un package è un meccanismo per raggruppare logicamente classi, interfacce e altre entità correlate, fornendo un namespace per evitare conflitti di nomi e migliorare l'organizzazione del codice. La sua utilità nella progettazione del software risiede nel facilitare la gestione di progetti complessi, promuovere la riutilizzabilità del codice, e fornire un controllo più granulare sulla visibilità delle classi e dei loro membri tramite i modificatori di accesso a livello di package. 
